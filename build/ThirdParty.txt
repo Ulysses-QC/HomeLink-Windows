@@ -1,0 +1,16 @@
+HomeLink third-party components
+
+Both Windows packages include the unmodified mihomo v1.19.35 Windows amd64 v1
+binary under a role-specific filename (HomeLink-Desktop.exe or HomeLink-Hotspot.exe).
+See Mihomo-LICENSE.txt for the GNU General Public License, version 3.
+Release: https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35
+Corresponding source: https://github.com/MetaCubeX/mihomo/tree/v1.19.35
+
+Desktop uses Microsoft.Web.WebView2 1.0.3537.50 for the optional speed test.
+See WebView2-LICENSE.txt and WebView2-NOTICE.txt in the Desktop package.
+Package: https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3537.50
+
+Gateway obtains WinDivert 2.2.2-A separately to set the DNS option in hotspot
+DHCP replies. See the upstream release for the license and source.
+Release: https://github.com/basil00/WinDivert/releases/tag/v2.2.2
+Source: https://github.com/basil00/WinDivert/tree/v2.2.2
