@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>HomeLink 无痕代理</title>
+  <style>
+    body { width:306px; margin:0; padding:19px; color:#14353a; background:#f5f8f9; font:14px/1.55 "Microsoft YaHei UI",sans-serif }
+    header { display:flex; justify-content:space-between; align-items:center }
+    strong { font:700 19px/1.4 "Segoe UI",sans-serif }
+    #status { padding:3px 9px; border-radius:5px; background:#e3e9eb; font-size:12px }
+    #status.on { background:#d6efe7; color:#0c6457 }
+    h1 { font-size:15px; margin:16px 0 4px }
+    p { margin:5px 0 13px; color:#4c6267 }
+    button { font:inherit; font-weight:600; width:100%; min-height:40px; cursor:pointer; border-radius:7px; border:1px solid #bed1d4; color:#155961; background:#fff; margin-top:8px }
+    button.primary { color:white; background:#10685f; border-color:#10685f }
+    button:hover { filter:brightness(.95) }
+    button:disabled { cursor:wait; opacity:.55 }
+    #error { color:#9f3624; margin:8px 0 0 }
+    #off { border:none; background:transparent; font-weight:400 }
+    small { color:#4c6267; display:block; margin-top:12px }
+  </style>
+</head>
+<body>
+  <header><strong>HomeLink</strong><span id="status" role="status">正在检查</span></header>
+  <section id="setup" hidden>
+    <h1>允许在无痕模式下运行</h1>
+    <p>在扩展详情中打开这个开关，然后再点 HomeLink。</p>
+    <button id="details" class="primary">打开扩展详情</button>
+  </section>
+  <section id="actions" hidden>
+    <h1>远端出口 · 无痕窗口</h1>
+    <p id="hint"></p>
+    <button id="bilibili" class="primary">通过远端出口打开哔哩哔哩</button>
+    <button id="check">在无痕窗口检查出口 IP</button>
+    <button id="off" hidden>关闭本次无痕代理</button>
+    <small>作用于此资料下所有无痕窗口。关闭最后一个无痕窗口后自动恢复。</small>
+  </section>
+  <div id="error" role="alert"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
