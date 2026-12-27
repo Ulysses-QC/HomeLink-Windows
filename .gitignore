@@ -1,0 +1,33 @@
+# Local builds and downloads
+/.cache/
+/dist/
+*.zip
+*.nupkg
+*.exe
+*.dll
+*.sys
+*.pdb
+*.ico
+*.tmp
+
+# Local setup, pairing and diagnostics
+*Pair*.txt
+settings.*
+status.txt
+*.dat
+*.db
+*.log
+*.log.old
+Link-Compare.txt
+*.etl
+*.pcap*
+*.lock
+*.active
+probe.yaml
+config.yaml
+config.yml
+*.json
+!Desktop/HomeLink-Chrome/manifest.json
+.env*
+Thumbs.db
+Desktop.ini
